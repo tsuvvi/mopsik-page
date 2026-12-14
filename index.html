@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Моя страничка</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1 {
+            color: #1a252f;
+            border-bottom: 3px solid #34495e;
+            padding-bottom: 10px;
+        }
+
+        #university-section {
+            background-color: #eef2f7;
+            padding: 15px;
+            border-left: 5px solid #0066cc;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Моя страничка</h1>
+
+    <h2>Информация о студенте</h2>
+    <p><strong>ФИО:</strong> Панкова Ника Алексеевна</p>
+
+    <h3>Моя фотография</h3>
+    <img src="mopsik.jpg" alt="Моя фотография" width="250"
+        style="border: 3px solid #34495e; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
+    <h4>Контакты</h4>
+    <p>
+        Электронная почта:
+        <a class="custom-link" href="mailto:nkpnkv@gmail.com">nkpnkv@gmail.com</a>
+    </p>
+    <p>
+        <a class="custom-link" href="https://nvsu.ru/" target="_blank" rel="noopener noreferrer">
+            Сайт моего ВУЗа (НВГУ)
+        </a>
+    </p>
+
+    <div id="university-section">
+        <h5>Мой ВУЗ — о НВГУ</h5>
+        <ul>
+            <li>НВГУ — Нижневартовский государственный университет.</li>
+            <li>Сегодня это ведущий вуз Ханты-Мансийского автономного округа — Югры.</li>
+            <li>Здесь реализуют более 140 образовательных программ: бакалавриат, специалитет, магистратура.</li>
+            <li>Готовят специалистов в самых разных сферах: от педагогики и гуманитарных наук до IT, инженерии,
+                экологии, дизайна и физической культуры.</li>
+        </ul>
+    </div>
+
+    <p><strong>Моя группа:</strong> 3401</p>
+    <p><strong>Моя будущая профессия:</strong> ещё в раздумьях</p>
+
+    <h4>Мои увлечения и хобби</h4>
+    <ul>
+        <li>Решение математических и логических задач, судоку;</li>
+        <li>Программирование;</li>
+        <li>Изучение новых языков программирования и технологий;</li>
+        <li>Вышивание и собирание картин по номерам.</li>
+    </ul>
+
+    <h2>Задание 2.2. Таблицы</h2>
+
+    <h3>Таблица А </h3>
+    <table border="1" cellspacing="0" cellpadding="10"
+        style="border-collapse: collapse; text-align: center; width: 600px; height: 200px;">
+        <tr>
+            <td colspan="5" style="background-color: #f9f9f9;"></td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="width: 20%;"></td>
+            <td style="width: 20%;"></td>
+            <td rowspan="3" style="width: 20%;"></td>
+            <td style="width: 20%;"></td>
+            <td style="width: 20%;"></td>
+        </tr>
+        <tr>
+            <td rowspan="2"></td>
+            <td rowspan="2"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <h3>Таблица Б </h3>
+
+    <style>
+        .table-b {
+            border-collapse: collapse;
+            width: 400px;
+            height: 400px;
+        }
+
+        .table-b td {
+            border: 2px solid black;
+        }
+
+        .color-teal {
+            background-color: #00fecc;
+        }
+
+        .color-cream {
+            background-color: #fffeca;
+        }
+    </style>
+
+    <table class="table-b">
+        <tr>
+            <td class="color-teal" colspan="8"></td>
+        </tr>
+        <tr>
+            <td class="color-cream" rowspan="6"></td>
+            <td class="color-teal" colspan="6"></td>
+            <td class="color-cream" rowspan="6"></td>
+        </tr>
+        <tr>
+            <td class="color-cream" rowspan="4"></td>
+            <td class="color-teal" colspan="4"></td>
+            <td class="color-cream" rowspan="4"></td>
+        </tr>
+        <tr>
+            <td class="color-cream" rowspan="2"></td>
+            <td style="background-color: red;"></td>
+            <td style="background-color: blue;"></td>
+            <td class="color-cream" rowspan="2"></td>
+        </tr>
+        <tr>
+            <td style="background-color: lime;"></td>
+            <td style="background-color: yellow;"></td>
+        </tr>
+        <tr>
+            <td class="color-teal" colspan="4"></td>
+        </tr>
+        <tr>
+            <td class="color-teal" colspan="6"></td>
+        </tr>
+        <tr>
+            <td class="color-teal" colspan="8"></td>
+        </tr>
+    </table>
+
+    <h2>Задание 2.3.</h2>
+
+
+
+    <form class="form-a">
+        <h1>ЗАО Птицефабрика №1</h1>
+
+        <table>
+            <tr>
+                <td>Фамилия</td>
+                <td><input type="text" size="25"></td>
+            </tr>
+            <tr>
+                <td>Инициалы</td>
+                <td><input type="text" size="25"></td>
+            </tr>
+            <tr>
+                <td>Пароль</td>
+                <td><input type="password" size="25"></td>
+            </tr>
+            <tr>
+                <td>Адрес получателя</td>
+                <td><input type="text" size="50"></td>
+            </tr>
+            <tr>
+                <td>Количество</td>
+                <td><input type="number" size="8"></td>
+            </tr>
+            <tr>
+                <td>Тип</td>
+                <td>
+                    <select>
+                        <option>Куриные</option>
+                        <option>Перепелиные</option>
+                    </select>
+
+                    <select>
+                        <option>Отборные</option>
+                        <option>Обычные</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Доставка</td>
+                <td>
+                    <input type="radio" name="delivery"> Почтой
+                    <input type="radio" name="delivery"> Электронно
+                    <input type="radio" name="delivery"> Курьером
+                </td>
+            </tr>
+            <tr>
+                <td>Требуется накладная</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Дополнительная информация</td>
+                <td>
+                    <textarea rows="3" cols="55"></textarea>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <hr>
+
+    <h2>Пример формы регистрации сайта</h2>
+
+    <div class="window">
+        <div class="window-title"></div>
+
+        <form class="form-b">
+            <div class="form-title">Пример формы регистрации сайта</div>
+
+            <label>Логин:</label>
+            <input type="text" class="small-input">
+
+            <label>Пароль:</label>
+            <input type="password" class="small-input" value="123456">
+
+            <label>URL-адрес сайта:</label>
+            <input type="text" class="small-input" value="http://">
+
+            <label>Название сайта:</label>
+            <input type="text" class="small-input">
+
+            <label>Описание сайта:</label>
+            <textarea rows="7" cols="55"></textarea>
+
+            <label>Тема сайта:</label>
+            <select>
+                <option>Тема не выбрана</option>
+                <option>Компьютеры</option>
+                <option>Образование</option>
+                <option>Развлечения</option>
+            </select>
+
+            <label>Баннер 88x31:</label>
+            <input type="file">
+
+            < <input type="reset" value="Очистить">
+                <input type="submit" value="Отправить">
+        </form>
+    </div>
+
+</body>
+
+</html>
